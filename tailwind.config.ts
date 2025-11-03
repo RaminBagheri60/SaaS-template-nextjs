@@ -12,7 +12,9 @@ const config: Config = {
     extend: {
       colors: {
         ...colors,
-        // primary: "#1A202C",
+        primary: "#0D9488", // Deep Teal
+        secondary: "#14B8A6", // Bright Teal
+        accent: "#22D3EE", // Light Cyan
       },
     },
   },
